@@ -1,0 +1,141 @@
+name: videolooper
+description: "A new Flutter project."
+
+publish_to: 'none' 
+
+
+version: 1.0.0+1
+
+environment:
+  # sdk: '>=3.4.0 <4.0.0'
+
+  sdk: '>=3.3.4 <4.0.0'
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  lottie: ^3.1.3
+  permission_handler: ^11.3.1
+  in_app_review: ^2.0.10
+  url_launcher: ^6.3.1
+  get_it: ^8.0.3
+  shared_preferences: ^2.2.3
+  share_plus: ^10.0.0
+  overlay_support: ^2.1.0
+  image_picker: ^1.1.2
+  video_trimmer: ^5.0.0
+  ffmpeg_kit_flutter_new: ^3.1.0
+  path: ^1.9.1
+  path_provider: ^2.1.5
+  text_editor: ^0.7.0
+  file_picker: ^8.1.3
+  audio_waveforms: ^1.1.0
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  provider: ^6.1.2
+  # google_mobile_ads: ^5.2.0
+
+dev_dependencies:
+  # flutter_test:
+  #   sdk: flutter
+  flutter_lints: ^3.0.0
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.12
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+    - assets/
+    - assets/overlays/
+    - assets/overlays2/
+
+
+  fonts:
+    - family: Brush
+      fonts:
+        - asset: fonts/brush.ttf
+    - family: Bubble
+      fonts:
+        - asset: fonts/bubble.ttf
+    - family: Cacao
+      fonts:
+        - asset: fonts/cacao.ttf
+    - family: Caramel
+      fonts:
+        - asset: fonts/caramel.ttf
+    - family: Carnival
+      fonts:
+        - asset: fonts/carnival.ttf
+    - family: Cartoon
+      fonts:
+        - asset: fonts/cartoon.ttf
+    - family: Cereal
+      fonts:
+        - asset: fonts/cereal.ttf
+    - family: Cheese
+      fonts:
+        - asset: fonts/cheese.ttf
+    - family: Chips
+      fonts:
+        - asset: fonts/chips.ttf
+    - family: Corn
+      fonts:
+        - asset: fonts/corn.ttf
+    - family: Dessert
+      fonts:
+        - asset: fonts/dessert.ttf
+    - family: Garden
+      fonts:
+        - asset: fonts/garden.ttf
+    - family: Giggle
+      fonts:
+        - asset: fonts/giggle.ttf
+    - family: Glue
+      fonts:
+        - asset: fonts/glue.ttf
+    - family: Jelly
+      fonts:
+        - asset: fonts/jelly.ttf
+    - family: Lobster
+      fonts:
+        - asset: fonts/lobster.ttf
+    - family: Magical
+      fonts:
+        - asset: fonts/magical.ttf
+    - family: Milk
+      fonts:
+        - asset: fonts/milk.ttf
+    - family: Morning
+      fonts:
+        - asset: fonts/morning.ttf
+    - family: Pancake
+      fonts:
+        - asset: fonts/pancake.ttf
+    - family: Peace
+      fonts:
+        - asset: fonts/peace.otf
+    - family: Playball
+      fonts:
+        - asset: fonts/playball.ttf
+    - family: Shiny
+      fonts:
+        - asset: fonts/shiny.ttf
+    - family: Signature
+      fonts:
+        - asset: fonts/signature.ttf
+    - family: Stone
+      fonts:
+        - asset: fonts/stone.ttf
+    - family: Trivia
+      fonts:
+        - asset: fonts/trivia.ttf
+    - family: Water
+      fonts:
+        - asset: fonts/water.ttf
+
